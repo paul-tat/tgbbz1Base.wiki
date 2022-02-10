@@ -1,0 +1,1 @@
+![Scrum Bild](https://www.marketinginstitut.biz/blog/wp-content/uploads/2020/09/SCRUM-1.png)
