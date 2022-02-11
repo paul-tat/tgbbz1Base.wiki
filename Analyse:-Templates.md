@@ -1,4 +1,4 @@
-### Templates
+# Templates
 
 ## Was sind Templates in Django
 Templates sind Html Dateien in welchen Programmcode stehen kann.
@@ -11,7 +11,7 @@ Man unterscheidet zwischen 4 Komponenten:
 3. Filter
 4. Kommentare
 
-# Variablen
+### Variablen
 Variablen sind recht selbsterklärend der Inhalt wird beim auswerten durch den Inhalt der Variable ersetzt.
 ```
 <p> {{ Model.Name }} </p>
