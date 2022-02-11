@@ -17,3 +17,11 @@ Variablen sind recht selbsterklärend der Inhalt wird beim auswerten durch den I
 <p> {{ Model.Name }} </p>
 ```
 In diesem Beispiel wird ein p-Tag erstellt welche als Content den Inhalt der Variable von Model.Name hat.
+
+
+
+
+
+
+
+
