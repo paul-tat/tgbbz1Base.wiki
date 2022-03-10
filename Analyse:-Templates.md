@@ -31,7 +31,25 @@ Eine volle liste aller Filter ist [hier](https://docs.djangoproject.com/en/4.0/r
 
 ### Tags
 Tags sind im Gegensatz zu Variablen die Logik implementation. Django bietet hier vorgefertigte.
-[Hier](https://docs.djangoproject.com/en/4.0/ref/templates/builtins/#built-in-tag-reference) ist eine liste aller von Django vorgefertigten Tags
+
+Ein paar gängige Tags sind:
+``` 
+{% for item in list %}
+ ... irgendein Html text oder weitere tags ...
+{% endfor %}
+```
+In diesem Beispiel wird der Inhalt der for-Schleife (oder auch foreach genannt) so oft wie es Elemente in der Liste gibt ausgeführt und auf den Inhalt des derzeitigen Elementes ist in der variable "item" enthalten.
+
+Ein weitere oft benutzer Tag ist der "If/else" Tag:
+```
+{% if condition_is_true %}
+    Do this block
+{% else %}
+    If not do this block
+{% endif %}
+```
+Dieser Tag ist gleichzustellen mit dem if/else aus anderen Programmiersprachen. Wenn die Kondition nach dem "if" wahr ist wird der nächste block ausgeführt, wenn nicht wird der übernächste Block (auch else-Block genannt) ausgeführt.
+
 
 
 
