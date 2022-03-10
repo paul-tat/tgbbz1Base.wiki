@@ -50,6 +50,16 @@ Ein weitere oft benutzer Tag ist der "If/else" Tag:
 ```
 Dieser Tag ist gleichzustellen mit dem if/else aus anderen Programmiersprachen. Wenn die Kondition nach dem "if" wahr ist wird der nächste block ausgeführt, wenn nicht wird der übernächste Block (auch else-Block genannt) ausgeführt.
 
+### Kommentare
+Kommentare können mir Django auch in die Source Dateien geschrieben werden.
+Kommentare werden von der Auswertungsengine nicht verarbeitet d.h. sie tragen nicht zur Steuerung des Programmes bei.
+```
+<p>Rendered text with {{ pub_date|date:"c" }}</p>
+{% comment "Optional note" %}
+    <p>Commented out text with {{ create_date|date:"c" }}</p>
+{% endcomment %}
+```
+
 
 
 
